@@ -1,1 +1,5 @@
-# Three-phase-AC-DC-rectifier-simulating-voltage-current-harmonics-and-power-factor-using-NI-Multisim.
+In this experiment, I analyzed the operation of a three-phase AC–DC full-bridge rectifier to understand its conversion process, waveform characteristics, and power quality performance. The objective was to study how a balanced three-phase AC input is converted into a DC output and to evaluate parameters such as average output voltage, load current, diode currents, and power factor.
+
+I performed circuit simulations using NI Multisim to observe the rectifier’s voltage and current waveforms under various load conditions, including resistive and inductive loads. The simulation results helped verify theoretical calculations for average and rms values of current and voltage. I also analyzed the harmonic content of the line current and explored ways to improve power factor and reduce current distortion using active elements.
+
+The experiment demonstrated that a three-phase rectifier produces a smoother DC output with lower ripple compared to single-phase rectifiers, resulting in higher efficiency and improved power quality. The findings confirmed the theoretical relationships between phase voltages, load parameters, and rectifier performance.
